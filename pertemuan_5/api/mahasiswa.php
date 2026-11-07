@@ -23,7 +23,7 @@ switch ($method) {
 
             $r = mysqli_query($koneksi, $q);
 
-            if (!$r) {
+            if (!$r) { 
                 sendResponse(
                     false,
                     "query gagal: " . mysqli_error($koneksi),
